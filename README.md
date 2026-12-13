@@ -1,18 +1,17 @@
 
-# Hi, I'm Nafiba 👋
+# hallur i'm nafi 👋
 
 
-### What I'm working on
-- Personal coding projects
-- Improving my problem solving and system design skills
-- Learning more about building real-world applications
+### what i'm working on
+- personal coding projects
+- learning more about building real-world applications
 
 ---
 
-### 📫 Let's Connect
+### let's connect
 
 💼 **LinkedIn** → [nafibabiru](https://www.linkedin.com/in/nafibabiru/)  
-📧 **Email** → birunafiba@gmail.com
+📧 **Email** → nafiba.biru@gmail.com
 
 <!--
 **nbiru-2/nbiru-2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
